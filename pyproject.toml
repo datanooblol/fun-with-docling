@@ -9,6 +9,7 @@ dependencies = [
     "brollm>=0.1.2",
     "broprompt>=0.1.4",
     "docling>=2.48.0",
+    "pillow>=11.3.0",
     "sentence-transformers>=5.1.0",
     "torch>=2.8.0",
     "transformers>=4.55.4",
